@@ -1,0 +1,15 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+groq>=0.4.2
+langgraph>=0.0.25
+langchain>=0.1.0,<0.3.0
+langchain-groq>=0.0.1
+langchain-core>=0.1.25,<0.3.0
+python-multipart>=0.0.6
+httpx>=0.24,<0.26
+supabase>=2.3.4
